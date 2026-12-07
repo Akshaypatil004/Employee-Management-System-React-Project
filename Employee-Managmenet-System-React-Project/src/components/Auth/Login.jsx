@@ -17,7 +17,7 @@ const Login = () => {
             <form className="flex flex-col justify-center items-center " 
             onSubmit={(e)=>{
               submitHandler(e)
-            }}>
+            }} autoComplete="off">
 
               <input required 
               className="rounded-full text-xl border-2 border-emerald-800 bg-transparent outline-none py-2 px-5 placeholder:text-grey-500 placeholder:italic" type="email" name="username" placeholder="Enter username"
@@ -25,6 +25,7 @@ const Login = () => {
               onChange={(e)=>{
                   setEmail(e.target.value)
               }}
+
               />
               <input  required 
               className="rounded-full text-xl border-2 border-emerald-800 bg-transparent outline-none py-2 px-5 mt-4 placeholder:text-grey-500  placeholder:italic" type="password" name="password" placeholder="Enter password"
@@ -32,6 +33,7 @@ const Login = () => {
               onChange={(e)=>{
                 setPassword(e.target.value)
               }}
+              autoComplete="new-password"
               />
               <button  className="rounded-full font-semibold  hover:bg-emerald-900 border-none bg-emerald-800 outline-none py-2 px-5 mt-5 w-full  placeholder:text-white">Log in</button>
             </form>
