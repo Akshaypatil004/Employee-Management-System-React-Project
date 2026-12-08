@@ -1,13 +1,17 @@
+import { useEffect } from "react"
 import Login from "./components/Auth/Login"
-import AdminDashabord from "./components/Dashboard/AdminDashabord"
-import EmployeeDashabord from "./components/Dashboard/EmployeeDashabord"
+import { setLocalStorage } from "./utils/localStorage"
 
 const App = () => {
+  useEffect(()=>{
+    setLocalStorage()
+  },[])
+
   return (
     <>
-    {/* <Login /> */}
+    <Login />
     {/* <EmployeeDashabord /> */}
-    <AdminDashabord />
+    {/* <AdminDashabord /> */}
     </>
   )
 }
